@@ -221,22 +221,16 @@ class _ReadingPageState extends State<ReadingPage> {
               child: IgnorePointer(
                 child: Align(
                   alignment: Alignment.topCenter,
-                  child: Opacity(
-                    opacity: 0.01,
-                    child: RepaintBoundary(
-                      key: _shareCardKey,
-                      child: Padding(
-                        padding: const EdgeInsets.all(16),
-                        child: _ShareCard(
-                          surahName: surah.transliteration,
-                          basmala: 'بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ',
-                          verseNumber: _shareVerse!.number,
-                          arabic: _shareVerse!.arabic,
-                          translation: _shareVerse!.translation,
-                          arabicSize: arabicSize + 2,
-                          translationSize: translationSize,
-                        ),
-                      ),
+                  child: RepaintBoundary(
+                    key: _shareCardKey,
+                    child: _ShareCard(
+                      surahName: surah.transliteration,
+                      basmala: 'بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ',
+                      verseNumber: _shareVerse!.number,
+                      arabic: _shareVerse!.arabic,
+                      translation: _shareVerse!.translation,
+                      arabicSize: arabicSize + 2,
+                      translationSize: translationSize,
                     ),
                   ),
                 ),
