@@ -221,6 +221,8 @@ class _ReadingPageState extends State<ReadingPage> {
               child: IgnorePointer(
                 child: Align(
                   alignment: Alignment.topCenter,
+                  widthFactor: 1,
+                  heightFactor: 1,
                   child: RepaintBoundary(
                     key: _shareCardKey,
                     child: _ShareCard(
