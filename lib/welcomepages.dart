@@ -271,7 +271,7 @@ class _WelcomePagesState extends State<WelcomePages> {
             const Padding(
               padding: EdgeInsets.all(16),
               child: Text(
-                'Mushafuk Quran',
+                'dev by Ab2xdev',
                 style: TextStyle(
                   color: WelcomePages.primary,
                   fontWeight: FontWeight.bold,
